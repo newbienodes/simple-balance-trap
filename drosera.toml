@@ -1,0 +1,18 @@
+ethereum_rpc = "http://20.52.99.211:59545"
+drosera_rpc  = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps]
+
+[traps.simple_balance_trap]
+path = "out/SimpleBalanceTrap.sol/SimpleBalanceTrap.json"
+response_contract = "0xE4Cb743Ba2D5B1Ce331f16D5C23dA39be2455673"   # <- INI address trap hasil forge create
+response_function = "checkAndRespond()"
+cooldown_period_blocks = 20
+min_number_of_operators = 1
+max_number_of_operators = 1
+block_sample_size = 10
+private_trap = true
+whitelist = ["0x6b37533f88830f9f0b039e8E52D14df628384943"]
+address = "0xE4Cb743Ba2D5B1Ce331f16D5C23dA39be2455673"            # <- SAMA dengan di atas
